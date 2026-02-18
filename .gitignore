@@ -1,0 +1,5 @@
+# Virtual environment
+venv/
+env/
+.venv/
+Other_Extra_Scripts/
